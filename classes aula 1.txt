@@ -1,0 +1,135 @@
+Classe Pessoa{
+
+	Cor-da-pele (string);
+	Idade (inter);
+	Genero (String);
+	Nome (string);
+	Estado-organismo (Boleano);
+
+	falar;
+	andar;
+	
+	
+
+
+
+}
+
+
+new pessoa Maria {
+
+	Cor-de-pele = "parda";
+	Idade = 19;
+	Genero = "feminino";
+	Nome = "Maria";
+	Estado-organismo = verdadeiro;
+	
+
+
+}
+
+new pessoa Joao {
+
+	Cor-de-pele = "branco
+	Idade = 20
+	Genero = "masculino
+	Nome = "Joao
+	Estado-organismo = verdadeiro;
+
+
+
+
+}
+
+--------------------------
+
+Class Cachorro{
+
+	Raça (string);
+	Nome (string);
+	gênero (string);
+	Idade (inter);
+	Peso (float);
+	Altura (float);
+
+	conmer;
+	envelhecer;
+
+}
+
+new cachorro jhon{
+
+	raça = "caramelo";
+	Idade = 2;
+	Genero = "masculino"
+	Nome = "jhon"
+	peso = 1.2kg;
+	altura = 500 cm
+
+
+
+
+}
+
+new cachorro jane{
+
+	raça = "poddle
+	Idade = 4;
+	Genero = "feminino";
+	Nome = "jane";
+	peso = 2.5kg;
+	altura = 250cm;
+
+
+
+
+}
+
+
+-------------------------------------------
+
+
+Recibo 
+
+
+Class documento-recibo{
+
+	estado-pago (boleano);
+	data-limite (inter);
+	valor (inter);
+	nome-devedor (string);
+	nome-empresa (float);
+	estado-data-recibo (bloean);
+
+	validade;
+	estado-pagamento;
+
+}
+
+new documento-recebido claro{
+
+	estado-pago = verdadeiro;
+	data-limite = 2/6/29;
+	valor = 1.902,09;
+	nome-devedor = "jonas"
+	nome-empresa = "claro network";
+	estado-data-recibo = em dia;
+
+
+
+
+}
+
+new documento-recebido tim{
+
+	estado-pago = falso;
+	data-limite = 2/3/1999;
+	valor = 2.902,09;
+	nome-devedor = "jaona"
+	nome-empresa = "tim network";
+	estado-data-recibo = atrasado;
+
+
+
+
+}

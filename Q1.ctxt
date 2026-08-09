@@ -1,0 +1,9 @@
+#BlueJ class context
+#Sat Aug 08 21:16:38 BRT 2026
+comment0.target=Q1
+comment1.target=void exibirInfo()
+comment2.target=void aplicarDesconto()
+comment3.target=void reduzirEstoque()
+comment4.params=args
+comment4.target=void main(java.lang.String[])
+numComments=5
